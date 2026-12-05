@@ -339,6 +339,7 @@ Never use generated faces as fake testimonials or reviews.
 | [Blender](https://www.blender.org/) | 3D modelling and animation | GPL |
 | [Affinity](https://www.affinity.studio/) | Photo, vector and layout in one app | Free (Canva-owned; check current terms) |
 | [Excalidraw](https://excalidraw.com/) | Sketchy diagrams | MIT |
+| [Orkas](https://orkas.ai/agents/image-studio/?source=gh_ralpberrydesign) | AI-assisted poster layouts and matching image sets | [MIT](https://github.com/Orkas-AI/Orkas/blob/main/LICENSE) desktop app; optional model usage may cost extra |
 
 ---
 
